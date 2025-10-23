@@ -1,25 +1,15 @@
 ﻿#include <stdio.h>
 #include <stdbool.h>
 int main() {
-    int today = 6;
-    switch (today) {
-    case 1:
-        printf("今天是星期一");
-        break;
-    case 2:
-        printf("今天是星期二");
-        break;
-    case 3:
-        printf("今天是星期三");
-        break;
-    case 4:
-        printf("今天是星期四");
-        break;
-    case 5:
-        printf("今天是星期五");
-        break;
-    default:
-        printf("今天是休息日");
+    int time = 12;
+    if (time <= 9) {
+        printf("还早呢多玩会儿\n");
+    }
+    else if (time == 11) {
+        printf("时候不早了");
+    }
+    else {
+        printf("不好，我的心脏，猝死了");
     }
     return 0;
 }
