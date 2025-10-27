@@ -1,15 +1,10 @@
 ﻿#include <stdio.h>
 
 int main() {
-    int i = 1;
-    while (i <= 6) {
-        if (i < 6) {
-            printf("不纯\n");
-    }
-        else {
-            printf("纯6硬豹");
-        }
-        i = i + 1;
+    int x=3;
+    int i;
+    for (i = 1; i <= 10; i++) {
+        printf("%d * %d = %d \n", x,i,x*i);
     }
     return 0;
 }
